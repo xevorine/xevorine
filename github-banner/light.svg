@@ -331,11 +331,11 @@
     <text x="0" y="0" fill="#475569">$</text>
     
     <!-- Staged clipped texts -->
-    <text x="18" y="0" fill="#06b6d4" font-weight="bold" clip-path="url(#clip1)" class="role-1">Informatics Student</text>
-    <text x="18" y="0" fill="#06b6d4" font-weight="bold" clip-path="url(#clip2)" class="role-2">Web Developer</text>
-    <text x="18" y="0" fill="#06b6d4" font-weight="bold" clip-path="url(#clip3)" class="role-3">AI Automation Explorer</text>
-    <text x="18" y="0" fill="#06b6d4" font-weight="bold" clip-path="url(#clip4)" class="role-4">Database Design Enthusiast</text>
-    <text x="18" y="0" fill="#06b6d4" font-weight="bold" clip-path="url(#clip5)" class="role-5">Machine Learning Learner</text>
+    <text x="18" y="0" fill="#06b6d4" font-weight="bold" clip-path="url(#clip1)" class="role-1">Informatics Graduate</text>
+    <text x="18" y="0" fill="#06b6d4" font-weight="bold" clip-path="url(#clip2)" class="role-2">Full-Stack Engineer</text>
+    <text x="18" y="0" fill="#06b6d4" font-weight="bold" clip-path="url(#clip3)" class="role-3">Backend &amp; API Builder</text>
+    <text x="18" y="0" fill="#06b6d4" font-weight="bold" clip-path="url(#clip4)" class="role-4">Database Systems Designer</text>
+    <text x="18" y="0" fill="#06b6d4" font-weight="bold" clip-path="url(#clip5)" class="role-5">AI Automation Builder</text>
 
     <!-- Blinking cursors translated in sync -->
     <g class="role-1">
@@ -365,7 +365,7 @@
     <g transform="translate(0, 22)">
       <text x="0" y="0" fill="#475569">education</text>
       <text x="80" y="0" fill="#334155">=</text>
-      <text x="100" y="0" fill="#10b981">"Informatics Student"</text>
+      <text x="100" y="0" fill="#10b981">"S1 Informatics Graduate"</text>
     </g>
     <g transform="translate(0, 44)">
       <text x="0" y="0" fill="#475569">focus</text>
